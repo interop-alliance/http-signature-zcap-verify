@@ -1,6 +1,6 @@
 # @interop/http-signature-zcap-verify ChangeLog
 
-## 13.2.1 - TBD
+## 13.2.1 - 2026-12-14
 
 ### Changed
 
