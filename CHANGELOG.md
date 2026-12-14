@@ -1,5 +1,11 @@
 # @interop/http-signature-zcap-verify ChangeLog
 
+## 13.2.1 - TBD
+
+### Changed
+
+- Update `@interop` deps to latest, dedupe lockfile.
+
 ## 13.2.0 - 2026-11-22
 
 ### Changed
